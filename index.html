@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Library Management System</h1>
+    <p>Manage Your Library Easily</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#add-book">Add Book</a>
+    <a href="#book-list">View Books</a>
+</nav>
+
+<main>
+
+    <section id="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Books</h3>
+                <p id="totalBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                <p id="availableBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Issued Books</h3>
+                <p id="issuedBooks">0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="add-book">
+        <h2>Add New Book</h2>
+
+        <form id="bookForm">
+            <label>Book Name</label>
+            <input type="text" id="bookName"
+                   placeholder="Enter book name" required>
+
+            <label>Author Name</label>
+            <input type="text" id="authorName"
+                   placeholder="Enter author name" required>
+
+            <label>Book ID</label>
+            <input type="text" id="bookId"
+                   placeholder="Enter unique book ID" required>
+
+            <button type="submit">Add Book</button>
+        </form>
+    </section>
+
+    <section id="book-list">
+        <h2>All Books</h2>
+
+        <input type="text" id="search"
+               placeholder="Search by book, author or ID">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookTable">
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Library Management System | BCA 2nd Year Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
